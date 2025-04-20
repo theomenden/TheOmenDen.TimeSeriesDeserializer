@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheOmenDen.TimeSeriesDeserializer", "TheOmenDen.TimeSeriesDeserializer\TheOmenDen.TimeSeriesDeserializer.csproj", "{B79205E2-D4D5-4051-9E81-8C90693B076C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheOmenDen.TimeSeriesDeserializer.Generator", "TheOmenDen.TimeSeriesDeserializer.Generator\TheOmenDen.TimeSeriesDeserializer.Generator.csproj", "{DAFBEE10-12DD-43DB-A06D-FD4930FC0863}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B79205E2-D4D5-4051-9E81-8C90693B076C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B79205E2-D4D5-4051-9E81-8C90693B076C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B79205E2-D4D5-4051-9E81-8C90693B076C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B79205E2-D4D5-4051-9E81-8C90693B076C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DAFBEE10-12DD-43DB-A06D-FD4930FC0863}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAFBEE10-12DD-43DB-A06D-FD4930FC0863}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAFBEE10-12DD-43DB-A06D-FD4930FC0863}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAFBEE10-12DD-43DB-A06D-FD4930FC0863}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2DB5B4F6-E6FC-4246-A115-A1C93F0AEAD7}
+	EndGlobalSection
+EndGlobal
